@@ -1,4 +1,4 @@
-# Welcome to documentation
+Welcome to this documentation of my programming language. I hope that you find the information that you searching.
 ## Hello World!
 It´s a tradition of programming to make a Hello World programm. In my programming language the code of this programm is that:
 
